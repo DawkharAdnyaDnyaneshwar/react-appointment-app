@@ -1,0 +1,129 @@
+.bg-container {
+  background-image: linear-gradient(to top, #9796f0, #fbc7d4);
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+  padding: 20px;
+}
+
+.main-container {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px;
+}
+
+.input-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  width: 90%;
+}
+
+.main-heading {
+  font-size: 24px;
+  font-weight: 600;
+  color: #171f46;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  max-width: 500px;
+}
+
+.label {
+  color: #b5b7c4;
+  font-size: 18px;
+}
+
+.input-el {
+  outline: none;
+  border: 2px solid #171f46;
+  padding: 5px;
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.input-el::placeholder {
+  color: #b5b7c4;
+}
+
+.submit-btn {
+  background-color: #8b5cf6;
+  height: 40px;
+  width: 100px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.appointment-img {
+  display: none;
+}
+
+.hr-line {
+  width: 90%;
+  border: 1px solid #b5b7c4;
+}
+
+.appointment-starred-heading-container {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heading {
+  font-size: 22px;
+  margin-left: 20px;
+}
+
+.starred {
+  height: 35px;
+  font-size: 12px;
+  border: 1px solid #9897f0;
+  border-radius: 10px;
+  background-color: #9897f0;
+  color: #ffffff;
+  padding: 10px;
+}
+
+.unstarred {
+  font-size: 12px;
+  border: 1px solid #9897f0;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #9897f0;
+  height: 35px;
+  padding: 10px;
+}
+
+.appointment-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+@media all and (min-width: 768px) {
+  .appointment-img {
+    display: block;
+    margin: 20px;
+    width: 300px;
+  }
+
+  .input-container {
+    padding: 0px;
+  }
+}
